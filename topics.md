@@ -1,0 +1,38 @@
+# Ricardo FX topic queue
+
+The daily run takes the FIRST unchecked topic, makes the video, then ticks it and adds a line to the log below.
+Add new topics anywhere in the list. When everything is ticked, write 10 new SMC / price-action / gold topics in the same style and keep going.
+
+- [x] Liquidity sweep (buy-side and sell-side, sweep then CHoCH)
+- [ ] Order blocks: the last candle before the big move
+- [ ] Fair value gaps: why price comes back to fill them
+- [ ] BOS vs CHoCH: continuation or reversal?
+- [ ] Premium vs discount: never buy expensive
+- [ ] Inducement: the fake level before the real one
+- [ ] Gold at the New York open: the 15-minute trap
+- [ ] Risk management for a $100 account (1% rule, lot size)
+- [ ] Liquidity sweep part 2: sweep + FVG entry
+- [ ] Equal lows: why your buy stop is someone's target
+- [ ] Mitigation blocks vs breaker blocks
+- [ ] The Asian range and the London sweep
+- [ ] Market structure in 60 seconds: HH, HL, LH, LL
+- [ ] Why breakout traders keep getting trapped
+- [ ] Risk to reward: why 1:3 beats a high win rate
+- [ ] Optimal trade entry (OTE): the 62-79% zone
+- [ ] Multi-timeframe: 4H bias, 15M entry
+- [ ] Stop hunts on gold: where NOT to put your stop
+- [ ] Displacement: how to see smart money stepping in
+- [ ] Revenge trading: the account killer (psychology)
+- [ ] Support and resistance flips (S/R flip)
+- [ ] Trendline liquidity: why trendlines get broken
+- [ ] Killzones: London and New York times explained
+- [ ] Spread and news: why price spikes on NFP
+- [ ] Journaling: the habit that fixes your trading
+- [ ] Double top or liquidity grab?
+- [ ] Partial profits and moving stop to breakeven
+- [ ] Weekly high/low as liquidity targets
+- [ ] Why 90% of traders blow accounts (overleverage)
+- [ ] Building a simple SMC checklist
+
+## Posted log
+- 2026-12-03 22:00 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (FB video 1433485575434194)

@@ -1,0 +1,11 @@
+*.wav
+*.m4a
+c[0-9]*.mp4
+*.part.mp4
+pv_*.png
+sheet*.png
+list.txt
+timeline.json
+*.onnx
+*.bin
+__pycache__/
