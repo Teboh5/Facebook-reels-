@@ -35,4 +35,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [ ] Building a simple SMC checklist
 
 ## Posted log
-- 2026-12-03 22:00 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (FB video 1433485575434194)
+- 2026-12-03 04:59 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (published now as a test, FB video 2390946065076044; old caption layout)
