@@ -4,6 +4,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
+# Facebook Reels covers roughly the bottom third (caption, buttons) and the top ~14%.
+# Keep all text and chart content between y=270 and y=1290.
+CAP_Y = 1225
 TL = json.load(open(os.path.join(WORK, "timeline.json")))
 PH, TOTAL = TL["phrases"], TL["total"]
 def S(i, f=0.0): return PH[i]["start"] + f * (PH[i]["end"] - PH[i]["start"])
@@ -44,7 +47,7 @@ def mk_py(mirror):
     lo, hi = 17, 47
     def py(p):
         if mirror: p = 64 - p
-        return 1400 - (p - lo) / (hi - lo) * (1400 - 440)
+        return 1060 - (p - lo) / (hi - lo) * (1060 - 420)
     return py
 
 def candle_times(mode):
@@ -211,7 +214,7 @@ def draw_caption(d, t):
         if s <= t < e:
             f = MED(50)
             line = " ".join(w for w, _ in ws)
-            x = (W - d.textlength(line, font=f)) / 2; y = 1640
+            x = (W - d.textlength(line, font=f)) / 2; y = CAP_Y
             for w, tw in ws:
                 col = WHITE if t >= tw else GREY
                 d.text((x, y), w, font=f, fill=col)
@@ -233,8 +236,8 @@ def draw_title(d, t):
 def emph(d, t, s, e, small, big, col):
     a = min(pr(t, s, 0.25), clamp((e - t) / 0.25))
     if a <= 0: return
-    label(d, W / 2, 1462, small, C(WHITE, a), 34, XB(34))
-    label(d, W / 2, 1504, big, C(col, a), 66, BLACK(66))
+    label(d, W / 2, 1092, small, C(WHITE, a), 34, XB(34))
+    label(d, W / 2, 1134, big, C(col, a), 66, BLACK(66))
 
 # ---------------- frame ----------------
 def frame(t):
@@ -270,7 +273,7 @@ def frame(t):
         for k, (n, l1, l2, ts) in enumerate(items):
             a = pr(t, ts, 0.25) * aa
             if a <= 0: continue
-            y = 640 + k * 260 + (1 - ease(a)) * 30
+            y = 500 + k * 230 + (1 - ease(a)) * 30
             d.ellipse([110, y, 200, y + 90], outline=C(TEAL, a), width=5)
             fw = d.textbbox((0, 0), n, font=BLACK(54))
             d.text((155 - (fw[2] - fw[0]) / 2 - fw[0], y + 45 - (fw[3] - fw[1]) / 2 - fw[1]), n, font=BLACK(54), fill=C(TEAL, a))
@@ -279,18 +282,18 @@ def frame(t):
     if t >= S(21) - 0.2:
         b = pr(t, S(21), 0.35)
         f = BLACK(140); s1, s2 = "RICARDO ", "FX"
-        w = d.textlength(s1 + s2, font=f); x = (W - w) / 2; y = 760 + (1 - ease(b)) * 30
+        w = d.textlength(s1 + s2, font=f); x = (W - w) / 2; y = 600 + (1 - ease(b)) * 30
         d.text((x, y), s1, font=f, fill=C(WHITE, b)); d.text((x + d.textlength(s1, font=f), y), s2, font=f, fill=C(ORANGE, b))
         c = pr(t, S(21, 0.45), 0.3)
         s = "COMMENT \"SWEEP\" FOR PART 2"; fp = XB(46)
         tw = d.textlength(s, font=fp)
-        d.rounded_rectangle([W / 2 - tw / 2 - 36, 990, W / 2 + tw / 2 + 36, 1080], radius=45, outline=C(TEAL, c), width=4)
-        d.text((W / 2 - tw / 2, 1010), s, font=fp, fill=C(TEAL, c))
-        label(d, W / 2, 1780, "Educational content. Not financial advice.", C(GREY, c), 30, MED(30))
+        d.rounded_rectangle([W / 2 - tw / 2 - 36, 830, W / 2 + tw / 2 + 36, 920], radius=45, outline=C(TEAL, c), width=4)
+        d.text((W / 2 - tw / 2, 850), s, font=fp, fill=C(TEAL, c))
+        label(d, W / 2, 980, "Educational content. Not financial advice.", C(GREY, c), 30, MED(30))
     draw_caption(d, t)
     # watermark
     if t < S(21) - 0.2:
-        label(d, W / 2, 1820, "RICARDO FX", (55, 55, 55), 28, XB(28))
+        label(d, W / 2, 1300, "RICARDO FX", (55, 55, 55), 28, XB(28))
     # global fade in/out
     g = min(pr(t, 0, 0.15), clamp((TOTAL - t) / 0.3))
     if g < 1: im = Image.fromarray((np.asarray(im, np.float32) * g).astype(np.uint8))

@@ -15,6 +15,7 @@ This repo makes one ~60-second faceless forex education Reel per day for the **R
    - `candle_times` / annotation timings, tied to phrase indices via `S(i, frac)` / `E(i)` so visuals land on the words,
    - annotation labels (circles, dashed levels, zones as translucent boxes if needed, callouts),
    - `SEC` section titles, the `emph(...)` punchlines, the how-to items, and the CTA pill word.
+   - **Safe zone:** Facebook covers the top ~14% and the bottom third of a Reel with its own UI. All text, labels and chart content must sit between y=270 and y=1290 (captions at `CAP_Y`=1225). Nothing important below 1290.
 5. **Voice + preview**: `cd episodes/NNN-slug && WORK=$PWD MODELS=/home/claude/tts python3 ../../template/tts.py 1.05` (run `template/build.sh` once first if the voice model isn't downloaded, or download it as build.sh does). Then `WORK=$PWD python3 render.py preview t1 t2 ...` at 8-10 busy moments, combine into one contact sheet and **look at it**. Fix overlaps, off-screen labels, text running into candles, and timing that doesn't match the words. Repeat until clean.
 6. **Build**: `WORK=$PWD bash ../../template/build.sh ../../reels/NNN-slug.mp4`. Check the duration (55-70 s) and pull a contact sheet from the final mp4 to confirm.
 7. **Commit and push**: only `reels/NNN-slug.mp4`, `episodes/NNN-slug/script.json`, `episodes/NNN-slug/render.py`, and `topics.md` (tick the topic, add the log line). Push to `main` with `git -c push.negotiate=true push origin HEAD`.
@@ -23,7 +24,7 @@ This repo makes one ~60-second faceless forex education Reel per day for the **R
    - `file_url`: `https://raw.githubusercontent.com/Teboh5/Facebook-reels-/main/reels/NNN-slug.mp4`
    - `video_state`: `SCHEDULED`, `scheduled_publish_time`: Unix time of the next 22:00 UTC that is at least 30 minutes away
    - `title`: catchy, under 70 chars; `description`: hook line + one-line value + `Comment "<WORD>" for part 2 🔥` + 8 hashtags (#forex #forextrading #smartmoneyconcepts #daytrading #gold #XAUUSD #tradingtips + one topic tag) + `Educational content, not financial advice.`
-   - `is_ai_generated`: true
+   - `is_ai_generated`: true (required: Meta's rules say a Reel narrated by a realistic AI voice must be labelled; an unlabelled one risks penalties)
    - Put the returned video_id in the topics.md log line, commit and push again.
 9. **If anything fails** (render, push, or Facebook), do not post a broken or half-finished video. Add a log line starting `FAILED:` with the reason, push it, and stop.
 
