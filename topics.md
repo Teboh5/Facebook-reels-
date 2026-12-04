@@ -4,7 +4,7 @@ The daily run takes the FIRST unchecked topic, makes the video, then ticks it an
 Add new topics anywhere in the list. When everything is ticked, write 10 new SMC / price-action / gold topics in the same style and keep going.
 
 - [x] Liquidity sweep (buy-side and sell-side, sweep then CHoCH)
-- [ ] Order blocks: the last candle before the big move
+- [x] Order blocks: the last candle before the big move
 - [ ] Fair value gaps: why price comes back to fill them
 - [ ] BOS vs CHoCH: continuation or reversal?
 - [ ] Premium vs discount: never buy expensive

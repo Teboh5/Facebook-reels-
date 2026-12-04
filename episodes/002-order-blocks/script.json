@@ -1,0 +1,23 @@
+[
+ ["H", "Ever wonder why price keeps coming back to the same exact spot before it flies?", null],
+ ["H", "That spot has a name. It's called an order block.", null],
+ ["H", "Let me explain.", null],
+ ["OB", "So here, price is falling, candle after candle.", null],
+ ["OB", "Then out of nowhere, a huge bullish move rips straight up.", null],
+ ["OB", "Now look at the last red candle right before that move.", null],
+ ["OB", "That's the order block. That's where big money loaded their buy orders.", null],
+ ["OB", "But they couldn't fill everything at once. Some orders are still waiting there.", null],
+ ["RT", "So watch this. Price pulls back,", null],
+ ["RT", "taps right into that last red candle,", null],
+ ["RT", "and bounces hard, straight to new highs.", null],
+ ["RT", "Big money just filled the rest of its orders.", null],
+ ["RT", "So if price returns to a bullish order block, it's a buy.", null],
+ ["BR", "And it works the same the other way.", null],
+ ["BR", "The last green candle before a big drop? That's a bearish order block.", null],
+ ["BR", "Price rallies back up, taps it,", null],
+ ["BR", "and dumps. Bearish order block, it's a sell.", null],
+ ["HT", "So how do you trade it? First, find the big move.", null],
+ ["HT", "Then mark the last opposite candle right before it.", null],
+ ["HT", "Wait for price to come back, and keep your stop just beyond the block.", null],
+ ["END", "Follow Ricardo F X for more, and comment BLOCK if you want part two!", "Follow Ricardo FX for more, and comment BLOCK if you want part two!"]
+]
