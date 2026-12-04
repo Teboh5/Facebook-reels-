@@ -38,3 +38,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-03 04:59 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (published now as a test, FB video 2390946065076044; old caption layout)
 - 2026-12-04 13:00 UTC [morning]: reels/002-order-blocks.mp4 — "Order Blocks: The Last Candle Before the Big Move" (FB video 1677640120695304)
 - 2026-12-04 17:30 UTC [midday]: reels/003-fair-value-gaps.mp4 — "Fair Value Gaps: Why Price Comes Back to Fill Them" (FB video 1185507300575315)
+- 2026-12-04 22:00 UTC [evening]: reels/004-bos-vs-choch.mp4 — "BOS vs CHoCH: Continuation or Reversal?" (FB video 2367842320718649)
