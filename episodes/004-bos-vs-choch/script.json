@@ -1,0 +1,21 @@
+[
+ ["H", "Price breaks a level, you jump in, and it reverses on you instantly. Sound familiar?", null],
+ ["H", "You confused a break of structure with a change of character.", null],
+ ["H", "Let me explain.", null],
+ ["BOS", "So here, price is trending up. Higher highs, higher lows.", null],
+ ["BOS", "Every time it pulls back, buyers step in and push it higher.", null],
+ ["BOS", "Now watch. Price closes above the last high.", null],
+ ["BOS", "That's a break of structure. B O S. The trend is still alive.", "That's a break of structure. BOS. The trend is still alive."],
+ ["BOS", "So a B O S in an uptrend means continuation. Keep looking for buys.", "So a BOS in an uptrend means continuation. Keep looking for buys."],
+ ["CH", "But now look at this higher low, the one that started the last push.", null],
+ ["CH", "Price fails to make a new high,", null],
+ ["CH", "rolls over, and closes below that higher low.", null],
+ ["CH", "That's a change of character, or chock.", "That's a change of character, or CHoCH."],
+ ["CH", "The buyers are done. The trend just flipped.", null],
+ ["CH", "So B O S means continuation. Chock means reversal.", "So BOS means continuation. CHoCH means reversal."],
+ ["CH", "Price broke the higher low and closed below? It's a sell.", null],
+ ["HT", "So how do you trade it? First, mark the last high and the last higher low.", null],
+ ["HT", "A close above the high is a B O S. Stay with the trend.", "A close above the high is a BOS. Stay with the trend."],
+ ["HT", "A close below the higher low is a chock. Wait for the pullback, then sell.", "A close below the higher low is a CHoCH. Wait for the pullback, then sell."],
+ ["END", "Follow Ricardo F X for more, and comment STRUCTURE if you want part two!", "Follow Ricardo FX for more, and comment STRUCTURE if you want part two!"]
+]

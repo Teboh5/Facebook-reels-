@@ -6,7 +6,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Liquidity sweep (buy-side and sell-side, sweep then CHoCH)
 - [x] Order blocks: the last candle before the big move
 - [x] Fair value gaps: why price comes back to fill them
-- [ ] BOS vs CHoCH: continuation or reversal?
+- [x] BOS vs CHoCH: continuation or reversal?
 - [ ] Premium vs discount: never buy expensive
 - [ ] Inducement: the fake level before the real one
 - [ ] Gold at the New York open: the 15-minute trap
