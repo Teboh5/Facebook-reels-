@@ -1,0 +1,23 @@
+[
+ ["H", "Ever see price rip away, then come right back to the same gap before it flies again?", null],
+ ["H", "That's not random. That's a fair value gap.", null],
+ ["H", "Let me explain.", null],
+ ["FVG", "So here, price is drifting down, nice and slow.", null],
+ ["FVG", "Then boom. Three candles, one huge bullish move straight up.", null],
+ ["FVG", "Now look at candle one's high, and candle three's low.", null],
+ ["FVG", "See that space between them? Price never traded there.", null],
+ ["FVG", "That's the fair value gap. The move was so fast, orders got left behind.", null],
+ ["FILL", "So watch this. Price pulls back,", null],
+ ["FILL", "drops right into the gap, fills it,", null],
+ ["FILL", "and bounces hard, straight to new highs.", null],
+ ["FILL", "The gap was a magnet, and then a launchpad.", null],
+ ["FILL", "So if price fills a bullish F V G and holds, it's a buy.", "So if price fills a bullish FVG and holds, it's a buy."],
+ ["BR", "And it works the same the other way.", null],
+ ["BR", "A big drop leaves a gap above price. That's a bearish F V G.", "A big drop leaves a gap above price. That's a bearish FVG."],
+ ["BR", "Price rallies back up, fills it,", null],
+ ["BR", "and dumps. Bearish F V G, it's a sell.", "and dumps. Bearish FVG, it's a sell."],
+ ["HT", "So how do you trade it? First, find the fast move.", null],
+ ["HT", "Then mark the gap between candle one and candle three.", null],
+ ["HT", "Wait for price to come back, and keep your stop just beyond the gap.", null],
+ ["END", "Follow Ricardo F X for more, and comment GAP if you want part two!", "Follow Ricardo FX for more, and comment GAP if you want part two!"]
+]

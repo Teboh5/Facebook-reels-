@@ -5,7 +5,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 
 - [x] Liquidity sweep (buy-side and sell-side, sweep then CHoCH)
 - [x] Order blocks: the last candle before the big move
-- [ ] Fair value gaps: why price comes back to fill them
+- [x] Fair value gaps: why price comes back to fill them
 - [ ] BOS vs CHoCH: continuation or reversal?
 - [ ] Premium vs discount: never buy expensive
 - [ ] Inducement: the fake level before the real one
@@ -37,3 +37,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 ## Posted log
 - 2026-12-03 04:59 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (published now as a test, FB video 2390946065076044; old caption layout)
 - 2026-12-04 13:00 UTC [morning]: reels/002-order-blocks.mp4 — "Order Blocks: The Last Candle Before the Big Move" (FB video 1677640120695304)
+- 2026-12-04 17:30 UTC [midday]: reels/003-fair-value-gaps.mp4 — "Fair Value Gaps: Why Price Comes Back to Fill Them" (FB video pending)
