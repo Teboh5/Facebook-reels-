@@ -36,3 +36,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 
 ## Posted log
 - 2026-12-03 04:59 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (published now as a test, FB video 2390946065076044; old caption layout)
+- 2026-12-04 13:00 UTC [morning]: reels/002-order-blocks.mp4 — "Order Blocks: The Last Candle Before the Big Move" (FB video 1677640120695304)
