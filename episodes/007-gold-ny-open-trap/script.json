@@ -1,0 +1,21 @@
+[
+ ["H", "You buy gold at the New York open, and minutes later you're stopped out.", null],
+ ["H", "That's the fifteen minute trap, and it gets new traders all the time.", "That's the 15-minute trap, and it gets new traders all the time."],
+ ["H", "Let me explain.", null],
+ ["SET", "Before the open, gold chops sideways in a tight range.", null],
+ ["SET", "Mark the high of that range. That's where the buy stops sit.", null],
+ ["OPEN", "Then it's nine thirty in New York, and volume floods in.", "Then it's 9:30 in New York, and volume floods in."],
+ ["OPEN", "The first candles explode higher, right through the range high.", null],
+ ["OPEN", "Breakout traders see that and jump in, buying the top.", null],
+ ["OPEN", "But look. The move stalls, and the wicks start getting longer.", null],
+ ["TRAP", "Within fifteen minutes, price closes back inside the range.", "Within 15 minutes, price closes back inside the range."],
+ ["TRAP", "That spike wasn't a breakout. It was a stop hunt.", null],
+ ["TRAP", "Big money used those buy orders to fill their sells.", null],
+ ["DROP", "Now price breaks the low of the first fifteen minutes,", "Now price breaks the low of the first 15 minutes,"],
+ ["DROP", "and gold drops, hard, all the way through the range low.", null],
+ ["DROP", "Spike above the highs, close back inside? It's a sell.", null],
+ ["HT", "Here's how to trade it. Don't touch the first fifteen minutes.", "Here's how to trade it. Don't touch the first 15 minutes."],
+ ["HT", "Mark the high and low of that opening range.", null],
+ ["HT", "Wait for a sweep and a close back inside, then trade the break.", null],
+ ["END", "Follow Ricardo F X for more, and comment GOLD if you want part two!", "Follow Ricardo FX for more, and comment GOLD if you want part two!"]
+]
