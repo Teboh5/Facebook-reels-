@@ -8,7 +8,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Fair value gaps: why price comes back to fill them
 - [x] BOS vs CHoCH: continuation or reversal?
 - [x] Premium vs discount: never buy expensive
-- [ ] Inducement: the fake level before the real one
+- [x] Inducement: the fake level before the real one
 - [ ] Gold at the New York open: the 15-minute trap
 - [ ] Risk management for a $100 account (1% rule, lot size)
 - [ ] Liquidity sweep part 2: sweep + FVG entry

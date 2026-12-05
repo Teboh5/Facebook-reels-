@@ -1,0 +1,22 @@
+[
+ ["H", "You found the perfect support, bought it, and got stopped out instantly. Why?", null],
+ ["H", "Because that level was a trap. It's called inducement.", null],
+ ["H", "Let me explain.", null],
+ ["SET", "Here's an uptrend. Price breaks out with a huge bullish move.", null],
+ ["SET", "The last down candle before that move is our order block.", null],
+ ["SET", "Then price makes a high and starts to pull back.", null],
+ ["IDM", "Look at this small low that forms on the way down.", null],
+ ["IDM", "Price bounces off it, and it looks like perfect support.", null],
+ ["IDM", "That's inducement. A fake level built to pull you in early.", null],
+ ["TRAP", "Retail traders buy right here, with stops just below that low.", null],
+ ["TRAP", "Now smart money has the liquidity it needs.", null],
+ ["TRAP", "Price breaks the low, sweeps every one of those stops,", null],
+ ["TRAP", "and keeps dropping, straight into the real order block.", null],
+ ["REAL", "That's the real level. Price taps the zone and reacts hard,", null],
+ ["REAL", "then rips to a brand new high, without those early buyers.", null],
+ ["REAL", "So the first obvious level is usually bait. Let it get swept.", null],
+ ["HT", "Here's the plan. Mark the order block that started the move.", null],
+ ["HT", "Spot the inducement, the first small low above it.", null],
+ ["HT", "Wait for that low to get swept, then look for your entry at the zone.", null],
+ ["END", "Follow Ricardo F X for more, and comment TRAP if you want part two!", "Follow Ricardo FX for more, and comment TRAP if you want part two!"]
+]
