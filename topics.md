@@ -11,7 +11,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Inducement: the fake level before the real one
 - [x] Gold at the New York open: the 15-minute trap
 - [x] Risk management for a $100 account (1% rule, lot size)
-- [ ] Liquidity sweep part 2: sweep + FVG entry
+- [x] Liquidity sweep part 2: sweep + FVG entry
 - [ ] Equal lows: why your buy stop is someone's target
 - [ ] Mitigation blocks vs breaker blocks
 - [ ] The Asian range and the London sweep
