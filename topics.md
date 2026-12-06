@@ -44,3 +44,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-05 22:00 UTC [evening]: reels/007-gold-ny-open-trap.mp4 — "Gold at the NY Open: The 15-Minute Trap" (FB video 2678493262571328)
 - 2026-12-06 13:00 UTC [morning]: reels/008-risk-100-account.mp4 — "$100 Account? The 1% Rule That Keeps You Trading" (FB video 1867441324395650)
 - 2026-12-06 17:30 UTC [midday]: reels/009-sweep-fvg-entry.mp4 — "Sweep + FVG Entry: Stop Buying the Wick" (FB video 1770953444575729)
+- 2026-12-06 22:00 UTC [evening]: reels/010-equal-lows.mp4 — "Equal Lows: Why Your Stop Loss Is Their Target" (FB video 1469050608007495)
