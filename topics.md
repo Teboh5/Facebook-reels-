@@ -10,7 +10,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Premium vs discount: never buy expensive
 - [x] Inducement: the fake level before the real one
 - [x] Gold at the New York open: the 15-minute trap
-- [ ] Risk management for a $100 account (1% rule, lot size)
+- [x] Risk management for a $100 account (1% rule, lot size)
 - [ ] Liquidity sweep part 2: sweep + FVG entry
 - [ ] Equal lows: why your buy stop is someone's target
 - [ ] Mitigation blocks vs breaker blocks
@@ -42,3 +42,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-05 13:00 UTC [morning]: reels/005-premium-vs-discount.mp4 — "Premium vs Discount: Stop Buying the Top" (FB video 1181071877772414)
 - 2026-12-05 17:30 UTC [midday]: reels/006-inducement.mp4 — "Inducement: The Fake Level That Traps Early Buyers" (FB video 1474024038185109)
 - 2026-12-05 22:00 UTC [evening]: reels/007-gold-ny-open-trap.mp4 — "Gold at the NY Open: The 15-Minute Trap" (FB video 2678493262571328)
+- 2026-12-06 13:00 UTC [morning]: reels/008-risk-100-account.mp4 — "Risk Management for a $100 Account: The 1% Rule" (FB video pending)

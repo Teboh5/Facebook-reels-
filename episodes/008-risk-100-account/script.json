@@ -1,0 +1,22 @@
+[
+ ["H", "Got a hundred dollar account, and one bad trade wipes out half of it?", "Got a $100 account, and one bad trade wipes out half of it?"],
+ ["H", "That's not your strategy. That's your lot size.", null],
+ ["H", "Let me explain.", null],
+ ["RULE", "Pro traders live by one simple rule. Risk one percent per trade.", "Pro traders live by one simple rule. Risk 1% per trade."],
+ ["RULE", "On a hundred dollar account, that's one dollar. Just one dollar.", "On a $100 account, that's $1. Just one dollar."],
+ ["RULE", "Sounds tiny? But tiny keeps you in the game.", null],
+ ["STOP", "So here's a buy on euro dollar. Your entry is right here.", "So here's a buy on EURUSD. Your entry is right here."],
+ ["STOP", "Your stop goes below the last higher low. Not where it feels comfortable.", null],
+ ["STOP", "That gap is your risk. Let's say it's ten pips.", "That gap is your risk. Let's say it's 10 pips."],
+ ["LOT", "Now the math. One dollar, divided by ten pips, is ten cents a pip.", "Now the math. $1, divided by 10 pips, is 10 cents a pip."],
+ ["LOT", "And on a micro lot, one pip is worth exactly ten cents.", "And on a micro lot, one pip is worth exactly 10 cents."],
+ ["LOT", "So your lot size is zero point zero one. That's it.", "So your lot size is 0.01. That's it."],
+ ["SURV", "Now here's why this matters. Say you hit five losses in a row.", null],
+ ["SURV", "Risking ten percent a trade, you're down forty one percent.", "Risking 10% a trade, you're down 41%."],
+ ["SURV", "Risking one percent? You're down less than five.", "Risking 1%? You're down less than 5%."],
+ ["SURV", "Big risk ends accounts. Small risk keeps you trading.", null],
+ ["HT", "So here's how to trade it. Risk one percent, max.", "So here's how to trade it. Risk 1%, max."],
+ ["HT", "Set your stop first, at a real level.", null],
+ ["HT", "Then calculate your lot size. Never the other way around.", null],
+ ["END", "Follow Ricardo F X for more, and comment RISK if you want part two!", "Follow Ricardo FX for more, and comment RISK if you want part two!"]
+]
