@@ -47,3 +47,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-06 22:00 UTC [evening]: reels/010-equal-lows.mp4 — "Equal Lows: Why Your Stop Loss Is Their Target" (FB video 1469050608007495)
 - 2026-12-07 13:00 UTC [morning]: reels/011-breaker-vs-mitigation.mp4 — "Breaker vs Mitigation Block: The Failed OB That Flips" (FB video 1526700859345550)
 - 2026-12-07 17:30 UTC [midday]: reels/012-asian-range-london-sweep.mp4 — "Asian Range Sweep: The London Open Fake-Out" (FB video 1734011024824074)
+- 2026-12-07 22:00 UTC [evening]: reels/013-market-structure.mp4 — "Market Structure in 60 Seconds: HH, HL, LH, LL" (FB video 1167173802322311)
