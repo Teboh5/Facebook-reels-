@@ -1,0 +1,22 @@
+[
+ ["H", "Ever bought the dip, and watched price just keep on falling?", null],
+ ["H", "You were fighting the trend. You need market structure.", null],
+ ["H", "Let me explain.", null],
+ ["UP", "In an uptrend, price pushes up and makes a high.", null],
+ ["UP", "Then it pulls back, but holds above the last low.", null],
+ ["UP", "That's a higher low. Then it breaks the high. Higher high.", null],
+ ["UP", "Higher highs, higher lows, again and again. That's an uptrend.", null],
+ ["UP", "And in an uptrend, you only look for buys.", null],
+ ["SH", "But watch this. Price drops, and closes below the last higher low.", null],
+ ["SH", "That's your warning. The uptrend is broken.", null],
+ ["SH", "Now it bounces, but it fails below the old high.", null],
+ ["SH", "That's a lower high. Then it dumps to a lower low.", null],
+ ["DN", "Lower highs, lower lows. That's a brand new downtrend, and sellers are in control.", null],
+ ["DN", "So once structure flips from higher lows to lower highs, it's a sell.", null],
+ ["FL", "And it works the same way in reverse.", null],
+ ["FL", "Break the last lower high, print a higher low, and it's a buy.", null],
+ ["HT", "So here's how to trade it, step by step.", null],
+ ["HT", "Mark every swing high and swing low, and find the trend.", null],
+ ["HT", "Only trade with it, and wait for a break of structure before you flip.", null],
+ ["END", "Follow Ricardo F X for more, and comment TREND if you want part two!", "Follow Ricardo FX for more, and comment TREND if you want part two!"]
+]
