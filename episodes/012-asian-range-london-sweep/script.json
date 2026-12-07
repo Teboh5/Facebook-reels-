@@ -1,0 +1,23 @@
+[
+ ["H", "Why does price fake one way at the London open, then run the other way?", null],
+ ["H", "It's not random. It's the Asian range sweep.", null],
+ ["H", "Let me explain.", null],
+ ["AS", "Overnight, during the Asian session, price barely moves at all.", null],
+ ["AS", "It chops sideways and builds a tight little range.", null],
+ ["AS", "Mark the Asian high and the Asian low.", null],
+ ["AS", "Breakout traders put buy stops above, and sell stops below.", null],
+ ["LS", "Then London opens at three A M New York time.", "Then London opens at 3 AM New York time."],
+ ["LS", "Price spikes above the Asian high,", null],
+ ["LS", "grabs all those buy stops, and closes right back inside the range.", null],
+ ["LS", "That's the London sweep. A fake breakout, built to trap you.", null],
+ ["RM", "Now the real move starts. Price breaks the Asian low,", null],
+ ["RM", "and keeps falling, straight into the New York session.", null],
+ ["RM", "So if London sweeps the Asian high and closes back inside, it's a sell.", null],
+ ["FL", "And it works the same way flipped.", null],
+ ["FL", "London sweeps the Asian low, closes back inside,", null],
+ ["FL", "and price rallies. That's a buy.", null],
+ ["HT", "So stop chasing the first move at the London open.", null],
+ ["HT", "Mark the range, wait for the sweep, wait for the close back inside.", null],
+ ["HT", "Then trade toward the other side.", null],
+ ["END", "Follow Ricardo F X for more, and comment ASIA if you want part two!", "Follow Ricardo FX for more, and comment ASIA if you want part two!"]
+]

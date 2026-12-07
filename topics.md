@@ -14,7 +14,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Liquidity sweep part 2: sweep + FVG entry
 - [x] Equal lows: why your buy stop is someone's target
 - [x] Mitigation blocks vs breaker blocks
-- [ ] The Asian range and the London sweep
+- [x] The Asian range and the London sweep
 - [ ] Market structure in 60 seconds: HH, HL, LH, LL
 - [ ] Why breakout traders keep getting trapped
 - [ ] Risk to reward: why 1:3 beats a high win rate
