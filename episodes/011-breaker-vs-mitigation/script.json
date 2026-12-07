@@ -1,0 +1,23 @@
+[
+ ["H", "Sold the order block, and price smashed right through it, straight into your stop?", null],
+ ["H", "That failed block isn't dead. It just flipped sides.", null],
+ ["H", "Let me explain.", null],
+ ["OB", "So here, price drops and makes a low, then rallies up.", null],
+ ["OB", "Look at the last green candle at the top. That's a bearish order block.", null],
+ ["OB", "Price drops from it, and sweeps right below the old low.", null],
+ ["BR", "Sellers think they've won. Then price rips straight back up,", null],
+ ["BR", "and smashes through that order block. It failed.", null],
+ ["BR", "That failed block is now a breaker block.", null],
+ ["BR", "Price pulls back, taps it, and launches higher.", null],
+ ["BR", "Sweep, then break. That's a breaker, and on the retest, it's a buy.", null],
+ ["MB", "Now the mitigation block. Same setup, one big difference.", null],
+ ["MB", "Price drops from the order block, but it can't make a lower low.", null],
+ ["MB", "No sweep. Just a higher low. Sellers are already out of gas.", null],
+ ["MB", "Price breaks back above the block, pulls back, taps it, and flies.", null],
+ ["MB", "No sweep, higher low? That's a mitigation block.", null],
+ ["HT", "So here's how to trade them.", null],
+ ["HT", "Mark the last candle before the drop.", null],
+ ["HT", "Wait for price to break back through it with power.", null],
+ ["HT", "Then buy the retest, with your stop just below the block.", null],
+ ["END", "Follow Ricardo F X for more, and comment BREAKER if you want part two!", "Follow Ricardo FX for more, and comment BREAKER if you want part two!"]
+]

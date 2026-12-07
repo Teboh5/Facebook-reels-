@@ -13,7 +13,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Risk management for a $100 account (1% rule, lot size)
 - [x] Liquidity sweep part 2: sweep + FVG entry
 - [x] Equal lows: why your buy stop is someone's target
-- [ ] Mitigation blocks vs breaker blocks
+- [x] Mitigation blocks vs breaker blocks
 - [ ] The Asian range and the London sweep
 - [ ] Market structure in 60 seconds: HH, HL, LH, LL
 - [ ] Why breakout traders keep getting trapped
