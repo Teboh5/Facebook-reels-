@@ -1,0 +1,23 @@
+[
+ ["H", "Winning seven out of ten trades, and your account is still going down?", "Winning 7 out of 10 trades, and your account is still going down?"],
+ ["H", "That's not bad luck. That's your risk to reward.", null],
+ ["H", "Let me explain.", null],
+ ["WR", "Most traders chase a high win rate. It feels good to be right.", null],
+ ["WR", "But they risk thirty dollars just to make ten.", "But they risk $30 just to make $10."],
+ ["WR", "So one loss wipes out three wins. That's the trap.", null],
+ ["RR", "Now look at a one to three setup. Here's a sell on gold.", "Now look at a 1:3 setup. Here's a sell on gold."],
+ ["RR", "Your stop goes just above the last lower high.", null],
+ ["RR", "That's your risk. Let's call it ten dollars.", "That's your risk. Let's call it $10."],
+ ["RR", "Your target is three times that distance. Thirty dollars.", "Your target is three times that distance. $30."],
+ ["RR", "So one win pays for three losses.", null],
+ ["MATH", "Now here's the math. Ten trades each.", "Now here's the math. 10 trades each."],
+ ["MATH", "Trader one wins seven out of ten, risking thirty to make ten.", "Trader 1 wins 7 out of 10, risking $30 to make $10."],
+ ["MATH", "He's still down twenty dollars.", "He's still down $20."],
+ ["MATH", "Trader two wins only four, risking ten to make thirty.", "Trader 2 wins only 4, risking $10 to make $30."],
+ ["MATH", "He's up sixty dollars. With a lower win rate.", "He's up $60. With a lower win rate."],
+ ["MATH", "So stop chasing wins. Start chasing reward.", null],
+ ["HT", "So here's how to trade it. Set your stop at a real level first.", null],
+ ["HT", "Then only take the trade if your target is at least three times your risk.", null],
+ ["HT", "No clean one to three? Skip it. There's always another setup.", "No clean 1:3? Skip it. There's always another setup."],
+ ["END", "Follow Ricardo F X for more, and comment REWARD if you want part two!", "Follow Ricardo FX for more, and comment REWARD if you want part two!"]
+]

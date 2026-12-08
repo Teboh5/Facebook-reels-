@@ -17,7 +17,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] The Asian range and the London sweep
 - [x] Market structure in 60 seconds: HH, HL, LH, LL
 - [x] Why breakout traders keep getting trapped
-- [ ] Risk to reward: why 1:3 beats a high win rate
+- [x] Risk to reward: why 1:3 beats a high win rate
 - [ ] Optimal trade entry (OTE): the 62-79% zone
 - [ ] Multi-timeframe: 4H bias, 15M entry
 - [ ] Stop hunts on gold: where NOT to put your stop
