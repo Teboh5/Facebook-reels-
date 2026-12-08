@@ -1,0 +1,23 @@
+[
+ ["H", "You bought the pullback, and price kept dropping right through your entry?", null],
+ ["H", "You didn't buy too late. You bought too early.", null],
+ ["H", "Let me explain.", null],
+ ["IMP", "First, you need a clean move. Price breaks structure to the upside.", null],
+ ["IMP", "Mark the swing low where the move started,", null],
+ ["IMP", "and the swing high where it ended.", null],
+ ["FIB", "Now drag your Fibonacci from that low to that high.", null],
+ ["FIB", "Most traders buy the first little dip, at thirty eight or fifty percent.", "Most traders buy the first little dip, at 38 or 50 percent."],
+ ["FIB", "But smart money waits deeper. Between sixty two and seventy nine percent.", "But smart money waits deeper. Between 62 and 79 percent."],
+ ["FIB", "That's the optimal trade entry. The O T E zone.", "That's the optimal trade entry. The OTE zone."],
+ ["ENT", "Watch this. Price pulls back, and traps the early buyers,", null],
+ ["ENT", "then taps right into the zone.", null],
+ ["ENT", "It rejects, hard, and flies past the old high.", null],
+ ["ENT", "Your stop goes just below the swing low.", null],
+ ["ENT", "Your target? The old high, or beyond it.", null],
+ ["ENT", "So if price breaks structure and pulls back into the O T E, it's a buy.", "So if price breaks structure and pulls back into the OTE, it's a buy."],
+ ["HT", "Here's how to trade it.", null],
+ ["HT", "One, wait for a break of structure first.", null],
+ ["HT", "Two, draw the fib on that impulse, low to high.", null],
+ ["HT", "Three, enter inside the zone, with your stop below the swing low.", null],
+ ["END", "Follow Ricardo F X for more, and comment O T E if you want part two!", "Follow Ricardo FX for more, and comment OTE if you want part two!"]
+]
