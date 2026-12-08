@@ -1,0 +1,22 @@
+[
+ ["H", "Ever bought a breakout, and watched price reverse the second you got in?", null],
+ ["H", "You're not unlucky. You got trapped.", null],
+ ["H", "Let me explain.", null],
+ ["RES", "So here, price keeps hitting the same resistance level.", null],
+ ["RES", "One, two, three touches. Everyone is watching it.", null],
+ ["RES", "Breakout traders are just waiting for one candle to close above.", null],
+ ["FB", "And here it comes. A big green candle breaks out.", null],
+ ["FB", "Everyone buys, with their stop losses just below the level.", null],
+ ["FB", "But the next candle? It closes right back inside.", null],
+ ["FB", "That breakout was fake. Smart money used it as a trap.", null],
+ ["TR", "Now all those breakout buyers are stuck, and their stops become fuel.", null],
+ ["TR", "Price drops right through their stops, and keeps falling.", null],
+ ["TR", "So if a breakout closes back below the level, it's a sell.", null],
+ ["RB", "Now here's what a real breakout looks like.", null],
+ ["RB", "Price closes above resistance, then comes back to retest it.", null],
+ ["RB", "The old resistance holds as new support,", null],
+ ["RB", "and price flies. Break, retest, hold. That's a buy.", null],
+ ["HT", "So stop buying the very first candle that breaks out.", null],
+ ["HT", "Wait for the retest. If it holds, buy. If it closes back inside, it's a trap.", null],
+ ["END", "Follow Ricardo F X for more, and comment TRAP if you want part two!", "Follow Ricardo FX for more, and comment TRAP if you want part two!"]
+]
