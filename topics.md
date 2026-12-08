@@ -49,3 +49,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-07 17:30 UTC [midday]: reels/012-asian-range-london-sweep.mp4 — "Asian Range Sweep: The London Open Fake-Out" (FB video 1734011024824074)
 - 2026-12-07 22:00 UTC [evening]: reels/013-market-structure.mp4 — "Market Structure in 60 Seconds: HH, HL, LH, LL" (FB video 1167173802322311)
 - 2026-12-08 13:00 UTC [morning]: reels/014-breakout-trap.mp4 — "Breakout Trap: Why You Keep Buying the Top" (FB video 918145267986926)
+- 2026-12-08 17:30 UTC [midday]: reels/015-risk-to-reward.mp4 — "Risk to Reward: Why 1:3 Beats a High Win Rate" (FB video 1631255471645441)
