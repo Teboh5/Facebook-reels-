@@ -51,3 +51,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-08 13:00 UTC [morning]: reels/014-breakout-trap.mp4 — "Breakout Trap: Why You Keep Buying the Top" (FB video 918145267986926)
 - 2026-12-08 17:30 UTC [midday]: reels/015-risk-to-reward.mp4 — "Risk to Reward: Why 1:3 Beats a High Win Rate" (FB video 1631255471645441)
 - 2026-12-08 22:00 UTC [evening]: reels/016-ote.mp4 — "OTE: The 62-79% Zone Smart Money Waits For" (FB video 1704408224607082)
+- 2026-12-09 13:00 UTC [morning]: reels/017-multi-timeframe.mp4 — "4H Bias, 15M Entry: Stop Trading Against the Trend" (FB video 1192138850133054)
