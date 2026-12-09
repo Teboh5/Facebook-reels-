@@ -1,0 +1,122 @@
+[
+ [
+  "H",
+  "Your stop on gold got hit by two dollars, then price exploded without you?",
+  "Your stop on gold got hit by $2, then price exploded without you?"
+ ],
+ [
+  "H",
+  "That wasn't bad luck. That was a stop hunt.",
+  null
+ ],
+ [
+  "H",
+  "Let me explain.",
+  null
+ ],
+ [
+  "BAD",
+  "Here's gold in an uptrend. Price pulls back and prints a clean low.",
+  null
+ ],
+ [
+  "BAD",
+  "Retail traders buy the bounce. And they all do this.",
+  null
+ ],
+ [
+  "BAD",
+  "They put their stop just below the low, right on a round number.",
+  null
+ ],
+ [
+  "BAD",
+  "Hundreds of stops, stacked in one tight spot.",
+  null
+ ],
+ [
+  "BAD",
+  "To big money, that's not risk. That's liquidity.",
+  null
+ ],
+ [
+  "HUNT",
+  "Watch this. Price spikes straight through the low,",
+  null
+ ],
+ [
+  "HUNT",
+  "hits every one of those stops,",
+  null
+ ],
+ [
+  "HUNT",
+  "and snaps right back above the level.",
+  null
+ ],
+ [
+  "HUNT",
+  "Then gold rallies to the target, without you.",
+  null
+ ],
+ [
+  "HUNT",
+  "If your stop is where everyone's stop is, it's a target.",
+  null
+ ],
+ [
+  "NOT",
+  "Don't hide your stop right under the obvious low.",
+  null
+ ],
+ [
+  "NOT",
+  "And never on a round number.",
+  null
+ ],
+ [
+  "NOT",
+  "Gold moves fast. Give it room beyond the liquidity.",
+  null
+ ],
+ [
+  "FIX",
+  "Better yet, let the hunt happen first.",
+  null
+ ],
+ [
+  "FIX",
+  "Wait for price to sweep the low and close back above.",
+  null
+ ],
+ [
+  "FIX",
+  "Then enter, stop below the wick, plus a small buffer.",
+  null
+ ],
+ [
+  "HT",
+  "Here's how to trade it.",
+  null
+ ],
+ [
+  "HT",
+  "One, never stack your stop under the obvious low.",
+  null
+ ],
+ [
+  "HT",
+  "Two, wait for the sweep and the close above.",
+  null
+ ],
+ [
+  "HT",
+  "Three, stop below the wick, with room for gold's volatility.",
+  null
+ ],
+ [
+  "END",
+  "Follow Ricardo F X for more, and comment STOP if you want part two!",
+  "Follow Ricardo FX for more, and comment STOP if you want part two!"
+ ]
+]
