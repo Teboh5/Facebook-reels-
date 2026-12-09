@@ -1,0 +1,23 @@
+[
+ ["H", "You found the perfect entry on the fifteen minute, and price ran straight through it?", "You found the perfect entry on the 15 minute, and price ran straight through it?"],
+ ["H", "Because you were trading against the bigger trend.", null],
+ ["H", "Let me explain.", null],
+ ["BIAS", "Start on the four hour chart. This is where you get your bias.", "Start on the 4 hour chart. This is where you get your bias."],
+ ["BIAS", "Price keeps making higher highs and higher lows.", null],
+ ["BIAS", "It breaks structure to the upside. So the bias is bullish.", null],
+ ["BIAS", "That means you only look for buys.", null],
+ ["ZONE", "Now price pulls back into a four hour demand zone.", "Now price pulls back into a 4 hour demand zone."],
+ ["ZONE", "Most traders buy the zone blindly, and get stopped out.", null],
+ ["ZONE", "Instead, we drop down to the fifteen minute.", "Instead, we drop down to the 15 minute."],
+ ["ENT", "Inside the zone, the fifteen minute is still falling. Lower highs, lower lows.", "Inside the zone, the 15 minute is still falling. Lower highs, lower lows."],
+ ["ENT", "So we wait. No entry yet.", null],
+ ["ENT", "Then price sweeps the low, and breaks above the last lower high.", null],
+ ["ENT", "That's your change of character. Now the fifteen minute agrees.", "That's your change of character. Now the 15 minute agrees."],
+ ["ENT", "Enter on the pullback, stop below the low, and target the four hour high.", "Enter on the pullback, stop below the low, and target the 4 hour high."],
+ ["ENT", "So if the four hour is bullish and the fifteen minute shifts up, it's a buy.", "So if the 4 hour is bullish and the 15 minute shifts up, it's a buy."],
+ ["HT", "Here's how to trade it.", null],
+ ["HT", "One, get your bias from the four hour.", "One, get your bias from the 4 hour."],
+ ["HT", "Two, wait for price to reach a four hour zone.", "Two, wait for price to reach a 4 hour zone."],
+ ["HT", "Three, drop to the fifteen minute and wait for the shift before you enter.", "Three, drop to the 15 minute and wait for the shift before you enter."],
+ ["END", "Follow Ricardo F X for more, and comment BIAS if you want part two!", "Follow Ricardo FX for more, and comment BIAS if you want part two!"]
+]

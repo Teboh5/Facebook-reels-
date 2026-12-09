@@ -19,7 +19,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Why breakout traders keep getting trapped
 - [x] Risk to reward: why 1:3 beats a high win rate
 - [x] Optimal trade entry (OTE): the 62-79% zone
-- [ ] Multi-timeframe: 4H bias, 15M entry
+- [x] Multi-timeframe: 4H bias, 15M entry
 - [ ] Stop hunts on gold: where NOT to put your stop
 - [ ] Displacement: how to see smart money stepping in
 - [ ] Revenge trading: the account killer (psychology)
