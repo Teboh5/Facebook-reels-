@@ -1,0 +1,22 @@
+[
+ ["H", "Ever drawn a perfect trendline, bought the third touch, and got stopped out instantly?", null],
+ ["H", "That's not the trendline failing. That's trendline liquidity.", null],
+ ["H", "Let me explain.", null],
+ ["TL", "So here, price is trending up, and every dip holds the same rising line.", null],
+ ["TL", "One touch, two touches, three touches. Looks perfect, right?", null],
+ ["TL", "Everyone sees it. So everyone buys the line,", null],
+ ["TL", "and they all put their stop loss just below it.", null],
+ ["TL", "Every touch adds more stops. That's a pile of liquidity.", null],
+ ["SW", "Now watch. Price breaks the trendline, hard.", null],
+ ["SW", "Buyers get stopped out, and breakout sellers jump in short.", null],
+ ["SW", "But that drop was the hunt. All those stops just got filled.", null],
+ ["SW", "Then price closes back above the line, and flies to new highs.", null],
+ ["SW", "So if price sweeps the trendline and reclaims it, it's a buy.", null],
+ ["DN", "And it works the same on a falling trendline.", null],
+ ["DN", "Stops sit above it, price spikes through them,", null],
+ ["DN", "then closes back below and dumps. Sweep and reject, it's a sell.", null],
+ ["HT", "So here's how to trade it. Never put your stop right under a trendline.", null],
+ ["HT", "Wait for price to run through it and grab the stops.", null],
+ ["HT", "Then enter on the close back inside, with your stop beyond the sweep.", null],
+ ["END", "Follow Ricardo F X for more, and comment TRENDLINE if you want part two!", "Follow Ricardo FX for more, and comment TRENDLINE if you want part two!"]
+]
