@@ -22,7 +22,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Multi-timeframe: 4H bias, 15M entry
 - [x] Stop hunts on gold: where NOT to put your stop
 - [x] Displacement: how to see smart money stepping in
-- [ ] Revenge trading: the account killer (psychology)
+- [x] Revenge trading: the account killer (psychology)
 - [ ] Support and resistance flips (S/R flip)
 - [ ] Trendline liquidity: why trendlines get broken
 - [ ] Killzones: London and New York times explained

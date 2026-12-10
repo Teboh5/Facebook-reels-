@@ -1,0 +1,21 @@
+[
+ ["H", "Lost a trade, and jumped right back in to win it back fast?", null],
+ ["H", "That's not trading. That's revenge trading.", null],
+ ["H", "Let me explain.", null],
+ ["L1", "So here's a normal sell on gold. Good setup, one percent risk.", "So here's a normal sell on gold. Good setup, 1% risk."],
+ ["L1", "But price pushes up and takes out your stop. It happens.", null],
+ ["L1", "Losses are part of the game. Even the best traders take them every week.", null],
+ ["REV", "But now you're angry. So you sell again, right away.", null],
+ ["REV", "No setup. No plan. And this time, double the lot size.", null],
+ ["REV", "Price keeps climbing. Stopped out again.", null],
+ ["REV", "So you go triple size, just to get it all back at once.", null],
+ ["REV", "Stopped again. One bad trade just turned into three.", null],
+ ["DMG", "Here's the math. Your first loss was one percent.", "Here's the math. Your first loss was 1%."],
+ ["DMG", "Then two percent. Then three. Now you're down six percent in one hour.", "Then 2%. Then 3%. Now you're down 6% in one hour."],
+ ["DMG", "That's six normal losses, gone in a single angry session.", "That's 6 normal losses, gone in a single angry session."],
+ ["DMG", "The market didn't take your money. Your emotions did.", null],
+ ["HT", "So here's how to stop it. Set a max of two losses per day.", "So here's how to stop it. Set a max of 2 losses per day."],
+ ["HT", "After a loss, close the charts and walk away for thirty minutes.", "After a loss, close the charts and walk away for 30 minutes."],
+ ["HT", "And never, ever raise your size to win it back.", null],
+ ["END", "Follow Ricardo F X for more, and comment CALM if you want part two!", "Follow Ricardo FX for more, and comment CALM if you want part two!"]
+]
