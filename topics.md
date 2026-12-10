@@ -55,3 +55,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-09 17:30 UTC [midday]: reels/018-gold-stop-hunts.mp4 — "Stop Hunts on Gold: Where NOT to Put Your Stop" (FB video 2067774877267599)
 - 2026-12-09 22:00 UTC [evening]: reels/019-displacement.mp4 — "Displacement: How to Spot Smart Money Stepping In" (FB video 1446281297672962)
 - 2026-12-10 13:00 UTC [morning]: reels/020-revenge-trading.mp4 — "Revenge Trading: How 1 Loss Turns Into 3" (FB video 1940761643553261)
+- 2026-12-10 17:30 UTC [midday]: reels/021-sr-flip.mp4 — "S/R Flip: Why Broken Support Becomes Your Best Sell" (FB video 1854094195641074)
