@@ -59,3 +59,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-10 22:00 UTC [evening]: reels/022-trendline-liquidity.mp4 — "Trendline Liquidity: Why Your Perfect Trendline Breaks" (FB video 4729708823984805)
 - 2026-12-11 13:00 UTC [morning]: reels/023-killzones.mp4 — "Killzones: The Only Hours Worth Trading" (FB video 1706212671051666)
 - 2026-12-11 17:30 UTC [midday]: reels/024-nfp-spread-spikes.mp4 — "NFP Spikes: The Spread Is What Stopped You Out" (FB video 2376903379380993)
+- 2026-12-11 22:00 UTC [evening]: reels/025-journaling.mp4 — "Trading Journal: The Habit That Fixes Your Trading" (FB video 29173427172340504)
