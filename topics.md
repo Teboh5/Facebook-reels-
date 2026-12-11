@@ -26,7 +26,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Support and resistance flips (S/R flip)
 - [x] Trendline liquidity: why trendlines get broken
 - [x] Killzones: London and New York times explained
-- [ ] Spread and news: why price spikes on NFP
+- [x] Spread and news: why price spikes on NFP
 - [ ] Journaling: the habit that fixes your trading
 - [ ] Double top or liquidity grab?
 - [ ] Partial profits and moving stop to breakeven
