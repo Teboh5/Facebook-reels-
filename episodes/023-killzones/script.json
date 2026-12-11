@@ -1,0 +1,21 @@
+[
+ ["H", "Trading all day and still getting chopped up? You're trading at the wrong time.", null],
+ ["H", "Smart money only shows up for a few hours. Those are the killzones.", null],
+ ["H", "Let me explain.", null],
+ ["DAY", "This is one full trading day, in New York time.", null],
+ ["DAY", "Overnight, the Asian session is slow. Small candles, tight range.", null],
+ ["DAY", "Trade in here and you just get chopped up.", null],
+ ["LON", "Then from two A M to five A M New York time, that's the London killzone.", "Then from 2 AM to 5 AM New York time, that's the London killzone."],
+ ["LON", "First, it often grabs the Asian high or low.", null],
+ ["LON", "Then volume floods in, and price makes the first big move of the day.", null],
+ ["NY", "Next, seven A M to ten A M. The New York killzone.", "Next, 7 AM to 10 AM. The New York killzone."],
+ ["NY", "This is where gold and the dollar move the most.", null],
+ ["NY", "New York either continues the London move, or reverses it hard.", null],
+ ["DZ", "And after that? Lunch time. Price goes flat.", null],
+ ["DZ", "Small candles, fake breakouts, and the same losses again and again.", null],
+ ["DZ", "So if you're outside a killzone, you're not trading. You're gambling.", null],
+ ["HT", "Here's how to use it. Mark both killzones on your chart.", null],
+ ["HT", "Only look for setups inside those windows.", null],
+ ["HT", "And when the killzone ends, close the charts and walk away.", null],
+ ["END", "Follow Ricardo F X for more, and comment KILLZONE if you want part two!", "Follow Ricardo FX for more, and comment KILLZONE if you want part two!"]
+]
