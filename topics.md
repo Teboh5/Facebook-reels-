@@ -28,7 +28,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Killzones: London and New York times explained
 - [x] Spread and news: why price spikes on NFP
 - [x] Journaling: the habit that fixes your trading
-- [ ] Double top or liquidity grab?
+- [x] Double top or liquidity grab?
 - [ ] Partial profits and moving stop to breakeven
 - [ ] Weekly high/low as liquidity targets
 - [ ] Why 90% of traders blow accounts (overleverage)
