@@ -1,0 +1,22 @@
+[
+ ["H", "Ever been up big on a trade, then watched it turn into a full loss?", null],
+ ["H", "That hurts. And it's one hundred percent avoidable.", "That hurts. And it's 100% avoidable."],
+ ["H", "Let me explain.", null],
+ ["SET", "Here's a buy on gold. Entry right here, after the pullback.", null],
+ ["SET", "Your stop goes below the higher low. Say that's one hundred dollars of risk.", "Your stop goes below the higher low. Say that's $100 of risk."],
+ ["SET", "First target at one R. Final target at three R.", "First target at 1R. Final target at 3R."],
+ ["TP1", "Price pushes up and tags one R. Most traders just sit there and hope.", "Price pushes up and tags 1R. Most traders just sit there and hope."],
+ ["TP1", "Instead, you close half your position right here.", null],
+ ["TP1", "That's fifty dollars locked in. Real money, in your pocket.", "That's $50 locked in. Real money, in your pocket."],
+ ["BE", "Then you move your stop loss up to your entry. That's breakeven.", null],
+ ["BE", "Now your worst case is zero. It's a free trade.", null],
+ ["BE", "And if price keeps running, your other half rides to three R.", "And if price keeps running, your other half rides to 3R."],
+ ["BE", "That's another one fifty. Two hundred total, on one trade.", "That's another $150. $200 total, on one trade."],
+ ["REV", "But what if price turns around instead?", null],
+ ["REV", "It drops back, taps your breakeven stop, and you're out.", null],
+ ["REV", "No loss. You still banked fifty dollars. That's the power of partials.", "No loss. You still banked $50. That's the power of partials."],
+ ["HT", "So here's how to trade it. Take half off at one R.", "So here's how to trade it. Take half off at 1R."],
+ ["HT", "Move your stop to entry only after that first target hits.", null],
+ ["HT", "Move it too early, and a normal pullback kicks you out.", null],
+ ["END", "Follow Ricardo F X for more, and comment PROFIT if you want part two!", "Follow Ricardo FX for more, and comment PROFIT if you want part two!"]
+]

@@ -29,7 +29,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Spread and news: why price spikes on NFP
 - [x] Journaling: the habit that fixes your trading
 - [x] Double top or liquidity grab?
-- [ ] Partial profits and moving stop to breakeven
+- [x] Partial profits and moving stop to breakeven
 - [ ] Weekly high/low as liquidity targets
 - [ ] Why 90% of traders blow accounts (overleverage)
 - [ ] Building a simple SMC checklist
