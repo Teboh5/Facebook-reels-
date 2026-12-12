@@ -62,3 +62,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-11 22:00 UTC [evening]: reels/025-journaling.mp4 — "Trading Journal: The Habit That Fixes Your Trading" (FB video 29173427172340504)
 - 2026-12-12 13:00 UTC [morning]: reels/026-double-top-liquidity-grab.mp4 — "Double Top or Liquidity Grab? Stop Selling Top 2" (FB video 1926242868371339)
 - 2026-12-12 17:30 UTC [midday]: reels/027-partial-profits-breakeven.mp4 — "Partial Profits: How to Turn a Winner Into a Free Trade" (FB video 1237042102319316)
+- 2026-12-12 22:00 UTC [evening]: reels/028-weekly-high-low.mp4 — "Weekly High & Low: The Liquidity Targets You're Ignoring" (FB video 2383594575749316)
