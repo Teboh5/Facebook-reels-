@@ -33,7 +33,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Weekly high/low as liquidity targets
 - [x] Why 90% of traders blow accounts (overleverage)
 - [x] Building a simple SMC checklist
-- [ ] Power of 3 (AMD): accumulation, manipulation, distribution
+- [x] Power of 3 (AMD): accumulation, manipulation, distribution
 - [ ] Judas swing: the fake move at the session open
 - [ ] Previous day high/low: the levels price hunts first
 - [ ] Gold and the dollar: why DXY moves XAUUSD

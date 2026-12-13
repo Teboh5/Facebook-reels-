@@ -1,0 +1,22 @@
+[
+ ["H", "Price fakes one way, stops you out, then runs the other way. Sound familiar?", null],
+ ["H", "That's the power of three. A, M, D.", "That's the Power of 3. AMD."],
+ ["H", "Let me explain.", null],
+ ["ACC", "First, accumulation. Price goes nowhere, in a tight little range.", null],
+ ["ACC", "This is usually the Asian session. Quiet, boring, sideways.", null],
+ ["ACC", "But big money is building positions, and stops are stacking below the range.", null],
+ ["MAN", "Then comes manipulation. Price drops below the range, fast.", null],
+ ["MAN", "Sellers jump in, and every buyer's stop loss gets hit.", null],
+ ["MAN", "It looks like the market is crashing. It's not. It's a trap.", null],
+ ["MAN", "Watch the close. Price snaps right back inside the range.", null],
+ ["DIS", "Now distribution. This is the real move.", null],
+ ["DIS", "Price breaks the top of the range, and runs, hard.", null],
+ ["DIS", "Everyone who sold that fake drop is now fuel for the rally.", null],
+ ["DIS", "So fake move down, close back inside, it's a buy.", null],
+ ["DC", "Now zoom out. That's exactly how a bullish daily candle is built.", null],
+ ["DC", "The open, a wick below it, then a big close near the high.", null],
+ ["HT", "So here's how to trade it. Mark the Asian range.", null],
+ ["HT", "Wait for the fake move out of it, and a close back inside.", null],
+ ["HT", "Then target the other side, with your stop beyond the wick.", null],
+ ["END", "Follow Ricardo F X for more, and comment A M D if you want part two!", "Follow Ricardo FX for more, and comment AMD if you want part two!"]
+]
