@@ -32,7 +32,17 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Partial profits and moving stop to breakeven
 - [x] Weekly high/low as liquidity targets
 - [x] Why 90% of traders blow accounts (overleverage)
-- [ ] Building a simple SMC checklist
+- [x] Building a simple SMC checklist
+- [ ] Power of 3 (AMD): accumulation, manipulation, distribution
+- [ ] Judas swing: the fake move at the session open
+- [ ] Previous day high/low: the levels price hunts first
+- [ ] Gold and the dollar: why DXY moves XAUUSD
+- [ ] Rejection blocks: when the wick is the signal
+- [ ] Balanced price range (BPR): two FVGs, one zone
+- [ ] Internal vs external liquidity: where price goes next
+- [ ] Silver bullet: the 10-11am New York setup
+- [ ] Turtle soup: trading the false breakout
+- [ ] FOMO entries: why chasing candles kills your R:R
 
 ## Posted log
 - 2026-12-03 04:59 UTC: reels/001-liquidity-sweep.mp4 — "Liquidity Sweep: Why Price Hits Your Stop Loss" (published now as a test, FB video 2390946065076044; old caption layout)

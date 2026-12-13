@@ -1,0 +1,22 @@
+[
+ ["H", "Still taking trades just because they look good? That's why you keep losing.", null],
+ ["H", "The pros don't guess. They use a checklist.", null],
+ ["H", "Let me explain.", null],
+ ["BIAS", "Step one, the bias. On the four hour, price is making higher highs and higher lows.", "Step one, the bias. On the 4H, price is making higher highs and higher lows."],
+ ["BIAS", "So we only look for buys. No sells, no exceptions.", null],
+ ["SW", "Step two, liquidity. Price pulls back and builds equal lows.", null],
+ ["SW", "Then it spikes below them and grabs every sell stop.", null],
+ ["SW", "That's the sweep. Big money just filled their orders.", null],
+ ["CH", "Step three, confirmation. Price rips back up with a big displacement candle,", null],
+ ["CH", "and closes above the last lower high. That's your change of character.", null],
+ ["CH", "And that fast move leaves a fair value gap behind.", null],
+ ["EN", "Step four, the entry. You wait for price to come back into that gap.", null],
+ ["EN", "Stop loss goes under the sweep low. Target the old high.", null],
+ ["EN", "Four ticks. That's a trade.", "4 ticks. That's a trade."],
+ ["NO", "But if even one box is empty, you don't take it.", null],
+ ["NO", "No sweep? No trade. No change of character? No trade.", null],
+ ["HT", "Write these four steps down and keep them next to your chart.", "Write these 4 steps down and keep them next to your chart."],
+ ["HT", "Tick every box before you click buy or sell.", null],
+ ["HT", "And if you're not sure, the answer is no.", null],
+ ["END", "Follow Ricardo F X for more, and comment CHECKLIST if you want part two!", "Follow Ricardo FX for more, and comment CHECKLIST if you want part two!"]
+]
