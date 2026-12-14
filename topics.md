@@ -78,3 +78,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-13 22:00 UTC [evening]: reels/031-power-of-3.mp4 — "Power of 3 (AMD): The Fake Move Before the Real One" (FB video 1432927425282874)
 - 2026-12-14 13:00 UTC [morning]: reels/032-judas-swing.mp4 — "Judas Swing: The Fake Move at the Session Open" (FB video 1497160319025949)
 - 2026-12-14 17:30 UTC [midday]: reels/033-previous-day-high-low.mp4 — "Previous Day High & Low: The Levels Price Hunts First" (FB video 1145662771402315)
+- 2026-12-14 22:00 UTC [evening]: reels/034-gold-dxy.mp4 — "Gold vs the Dollar: Why DXY Moves XAUUSD" (FB video 2089719381849494)
