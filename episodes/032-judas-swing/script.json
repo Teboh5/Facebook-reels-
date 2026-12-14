@@ -1,0 +1,22 @@
+[
+ ["H", "Why does price always go the wrong way right at the session open?", null],
+ ["H", "That's the Judas swing. And it's designed to trap you.", null],
+ ["H", "Let me explain.", null],
+ ["SET", "So here, your four hour bias is bullish. You want buys.", "So here, your 4-hour bias is bullish. You want buys."],
+ ["SET", "Overnight, the Asian session builds a tight little range.", null],
+ ["SET", "And right below that range? Sell stops. Lots of them.", null],
+ ["JUD", "Then London opens. Mark that opening price.", null],
+ ["JUD", "And instead of going up, price drops, hard.", null],
+ ["JUD", "Breakout sellers jump in, and every buyer gets stopped out.", null],
+ ["JUD", "It looks bearish. It's not. It's a fake move.", null],
+ ["REAL", "Watch the close. Price snaps back above the opening price.", null],
+ ["REAL", "Now the trap is set, and the real move starts.", null],
+ ["REAL", "So if price fakes down at the open, and closes back above, it's a buy.", null],
+ ["BEAR", "And on a bearish day, it's the opposite.", null],
+ ["BEAR", "Price pumps above the open, sweeps the buy stops,", null],
+ ["BEAR", "closes back below, and dumps. Fake pump at the open, it's a sell.", null],
+ ["HT", "So here's how to trade it. Know your bias first.", null],
+ ["HT", "Mark the opening price, and wait for the fake move against your bias.", null],
+ ["HT", "Then enter on the close back through the open, with your stop beyond the wick.", null],
+ ["END", "Follow Ricardo F X for more, and comment JUDAS if you want part two!", "Follow Ricardo FX for more, and comment JUDAS if you want part two!"]
+]

@@ -34,7 +34,7 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - [x] Why 90% of traders blow accounts (overleverage)
 - [x] Building a simple SMC checklist
 - [x] Power of 3 (AMD): accumulation, manipulation, distribution
-- [ ] Judas swing: the fake move at the session open
+- [x] Judas swing: the fake move at the session open
 - [ ] Previous day high/low: the levels price hunts first
 - [ ] Gold and the dollar: why DXY moves XAUUSD
 - [ ] Rejection blocks: when the wick is the signal
