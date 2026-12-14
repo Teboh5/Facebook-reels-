@@ -76,3 +76,4 @@ Add new topics anywhere in the list. When everything is ticked, write 10 new SMC
 - 2026-12-13 13:00 UTC [morning]: reels/029-overleverage.mp4 — "Overleverage: Why Most Traders Blow Their First Account" (FB video 1880663496583668)
 - 2026-12-13 17:30 UTC [midday]: reels/030-smc-checklist.mp4 — "The 4-Step SMC Checklist: No Ticks, No Trade" (FB video 1146880098104758)
 - 2026-12-13 22:00 UTC [evening]: reels/031-power-of-3.mp4 — "Power of 3 (AMD): The Fake Move Before the Real One" (FB video 1432927425282874)
+- 2026-12-14 13:00 UTC [morning]: reels/032-judas-swing.mp4 — "Judas Swing: The Fake Move at the Session Open" (FB video 1497160319025949)
